@@ -1,9 +1,9 @@
-# Subhajit Dutta, PhD
+# Subhajit Dutta
 
-**Experimental cancer biologist & data-driven informatician** · Hamburg, Germany · [duttasubhajit.com](https://duttasubhajit.com/)
+**Experimental cancer biologist & data-driven informatician** (PhD qualified, award pending) · Hamburg, Germany · [duttasubhajit.com](https://duttasubhajit.com/)
 
 - **Research:** Telomere biology, mitochondrial function and local translation in migrating cancer cells, quantitative live-cell & super-resolution image analysis (optical flow, nematic order, topological defects), and large-scale single-cell, spatial & pan-cancer multi-omics.
-- **Current & Education:** Researcher at the Institute of Biochemistry and Molecular Cell Biology (IBMZ), University Medical Center Hamburg-Eppendorf (UKE); **PhD in Cell and Molecular Biology (*cum laude*)**, University of Hamburg / UKE (defended December 2026). Previously at CSIR-IGIB (New Delhi), IIT Jodhpur, University of Helsinki and NISER Bhubaneswar.
+- **Current & Education:** Researcher at the Institute of Biochemistry and Molecular Cell Biology (IBMZ), University Medical Center Hamburg-Eppendorf (UKE); doctoral defence passed 3 December 2026 (*cum laude*; **PhD qualified, formal degree award pending**) in Cell and Molecular Biology, University of Hamburg / UKE. Previously at CSIR-IGIB (New Delhi), IIT Jodhpur, University of Helsinki and NISER Bhubaneswar.
 - **Selected open-source tools:**
   - [**WEFT**](https://github.com/subhajit-dutta-bio/weft-spatial) — Orientation fields of spatial gene expression against histological tissue fabric ([preprint](https://doi.org/10.21203/rs.3.rs-12084936/v1))
   - [**EnhancerForge v1.0**](https://github.com/subhajit-dutta-bio/EnhancerForge-v1.0) — Grammar-constrained, conformal-certified engineering of human *cis*-regulatory elements ([preprint](https://doi.org/10.64898/2026.12.08.772309))
